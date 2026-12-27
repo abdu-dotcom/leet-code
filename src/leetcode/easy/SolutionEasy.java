@@ -2,7 +2,7 @@ package leetcode.easy;
 
 import java.util.HashMap;
 
-public class Solution {
+public class SolutionEasy {
 
     // brute force solution
     public int[] twoSumBruteForce(int[] nums, int target) {
