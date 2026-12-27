@@ -10,6 +10,7 @@ void main() {
     System.out.println(Arrays.toString(se.twoSumBruteForce(numbs, target)));
     System.out.println(Arrays.toString(se.twoSumHashMap(numbs, target)));
 
+
     // solution medium
     SolutionMedium sm = new SolutionMedium();
     // Divide Two Integers

@@ -39,4 +39,19 @@ public class SolutionEasy {
         }
         return new int[0];
     }
+
+    public int removeDuplicates(int[] nums) {
+        int k = 1;
+
+        for(int i = 1; i < nums.length; i++){
+            int targetIndex = nums[i];
+
+            if(nums[k-1] != targetIndex){
+                nums[k] = targetIndex;
+                k++;
+            }
+        }
+
+        return k;
+    }
 }
