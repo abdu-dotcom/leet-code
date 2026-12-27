@@ -6,6 +6,7 @@
       <sourceFolder url="file://$MODULE_DIR$/Running_Local" type="java-resource" />
       <sourceFolder url="file://$MODULE_DIR$/Running_Local/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Test/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/Test" />
     </content>
     <orderEntry type="inheritedJdk" />
